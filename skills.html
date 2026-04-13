@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Skills | Michael Nyamande</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo"><img src="logo.png" alt="Ghetto Coder" class="nav-logo-img"/></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">About</a></li>
+      <li><a href="skills.html" class="active">Skills</a></li>
+      <li><a href="certificates.html">Certificates</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fa-solid fa-sun" id="themeIcon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="page skills-page">
+    <div class="page-header reveal">
+      <h1 class="section-title">Technical <span class="accent">Skills</span></h1>
+      <p class="page-subtitle">A multi-disciplinary engineer comfortable across the full stack.</p>
+    </div>
+
+    <section class="skills-grid reveal">
+
+      <div class="skill-card">
+        <div class="skill-icon-wrap html-color">
+          <i class="fa-brands fa-html5"></i>
+        </div>
+        <div class="skill-info">
+          <div class="skill-header">
+            <span class="skill-name">HTML5</span>
+            <span class="skill-pct">92%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-pct="92"></div></div>
+          <p class="skill-desc">Semantic markup, accessibility, SEO best practices, and modern HTML5 APIs.</p>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon-wrap css-color">
+          <i class="fa-brands fa-css3-alt"></i>
+        </div>
+        <div class="skill-info">
+          <div class="skill-header">
+            <span class="skill-name">CSS3</span>
+            <span class="skill-pct">88%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-pct="88"></div></div>
+          <p class="skill-desc">Flexbox, Grid, animations, responsive design, CSS variables, and preprocessors.</p>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon-wrap pm-color">
+          <i class="fa-solid fa-diagram-project"></i>
+        </div>
+        <div class="skill-info">
+          <div class="skill-header">
+            <span class="skill-name">Software Project Manager</span>
+            <span class="skill-pct">85%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-pct="85"></div></div>
+          <p class="skill-desc">Agile/Scrum, risk management, stakeholder communication, sprint planning, and delivery.</p>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon-wrap design-color">
+          <i class="fa-solid fa-pen-ruler"></i>
+        </div>
+        <div class="skill-info">
+          <div class="skill-header">
+            <span class="skill-name">Graphic Designer</span>
+            <span class="skill-pct">80%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-pct="80"></div></div>
+          <p class="skill-desc">Brand identity, UI/UX systems, typography, illustration, and print & digital media.</p>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon-wrap server-color">
+          <i class="fa-solid fa-server"></i>
+        </div>
+        <div class="skill-info">
+          <div class="skill-header">
+            <span class="skill-name">Server Administrator</span>
+            <span class="skill-pct">78%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-pct="78"></div></div>
+          <p class="skill-desc">Linux/Windows server management, networking, security hardening, and cloud platforms.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Tools row -->
+    <section class="tools-section reveal">
+      <h2 class="section-title" style="margin-bottom:2rem">Tools <span class="accent">&amp;</span> Stack</h2>
+      <div class="tools-row">
+        <span class="tool-badge"><i class="fa-brands fa-git-alt"></i> Git</span>
+        <span class="tool-badge"><i class="fa-brands fa-linux"></i> Linux</span>
+        <span class="tool-badge"><i class="fa-brands fa-figma"></i> Figma</span>
+        <span class="tool-badge"><i class="fa-brands fa-js"></i> JavaScript</span>
+        <span class="tool-badge"><i class="fa-brands fa-python"></i> Python</span>
+        <span class="tool-badge"><i class="fa-brands fa-docker"></i> Docker</span>
+        <span class="tool-badge"><i class="fa-brands fa-aws"></i> AWS</span>
+        <span class="tool-badge"><i class="fa-solid fa-database"></i> SQL</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Michael Nyamande · Built with <span class="accent">❤</span> &amp; code</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

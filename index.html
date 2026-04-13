@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Michael Nyamande | Software Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo"><img src="logo.png" alt="Ghetto Coder" class="nav-logo-img"/></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="certificates.html">Certificates</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fa-solid fa-sun" id="themeIcon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── HERO / ABOUT ── -->
+  <main class="page about-page">
+
+    <section class="hero">
+      <div class="hero-text">
+        <p class="hero-tag">Software Engineer</p>
+        <h1 class="hero-name">Michael<br/><span class="accent">Nyamande</span></h1>
+        <p class="hero-statement">
+          I architect digital experiences that bridge elegant code with real-world impact —
+          building systems that are fast, scalable, and built to last.
+        </p>
+        <div class="hero-cta">
+          <a href="contact.html" class="btn btn-primary">Hire Me</a>
+          <a href="skills.html" class="btn btn-outline">View Skills</a>
+        </div>
+      </div>
+
+      <div class="hero-avatar">
+        <div class="avatar-ring">
+          <div class="avatar-inner avatar-img-wrap">
+            <img src="logo.png" alt="Ghetto Coder" class="avatar-logo-img"/>
+          </div>
+        </div>
+        <div class="orbit orbit-1"><span class="orbit-dot"></span></div>
+        <div class="orbit orbit-2"><span class="orbit-dot"></span></div>
+        <div class="orbit orbit-3"><span class="orbit-dot orbit-dot-accent2"></span></div>
+      </div>
+    </section>
+
+    <!-- Academic / Career Focus -->
+    <section class="focus-section reveal">
+      <h2 class="section-title">Academic <span class="accent">&amp;</span> Career Focus</h2>
+      <div class="focus-grid">
+        <div class="focus-card">
+          <i class="fa-solid fa-code focus-icon"></i>
+          <h3>Front-End Development</h3>
+          <p>Designing eye catching web applications with interactive front-end interfaces.</p>
+        </div>
+        <div class="focus-card">
+          <i class="fa-solid fa-diagram-project focus-icon"></i>
+          <h3>Project Leadership</h3>
+          <p>Driving cross-functional teams using Agile methodologies to deliver high-quality software on time and budget.</p>
+        </div>
+        <div class="focus-card">
+          <i class="fa-solid fa-server focus-icon"></i>
+          <h3>Infrastructure &amp; DevOps</h3>
+          <p>Managing servers, CI/CD pipelines, and cloud deployments to ensure 99.9% uptime and performance.</p>
+        </div>
+        <div class="focus-card">
+          <i class="fa-solid fa-palette focus-icon"></i>
+          <h3>Visual Design</h3>
+          <p>Crafting compelling brand identities and UI/UX systems that communicate clearly and engage audiences.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Counters -->
+    <section class="counters-section reveal">
+      <h2 class="section-title">By The <span class="accent">Numbers</span></h2>
+      <div class="counters-grid">
+        <div class="counter-card">
+          <span class="counter-num" data-target="5">0</span>
+          <span class="counter-plus">+</span>
+          <p class="counter-label">Years Experience</p>
+        </div>
+        <div class="counter-card">
+          <span class="counter-num" data-target="30">0</span>
+          <span class="counter-plus">+</span>
+          <p class="counter-label">Projects Delivered</p>
+        </div>
+        <div class="counter-card">
+          <span class="counter-num" data-target="12">1</span>
+          <span class="counter-plus">+</span>
+          <p class="counter-label">Certifications</p>
+        </div>
+        <div class="counter-card">
+          <span class="counter-num" data-target="98">60</span>
+          <span class="counter-plus">%</span>
+          <p class="counter-label">Client Satisfaction</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Michael Nyamande · Built with <span class="accent">❤</span> &amp; code</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact | Michael Nyamande</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo"><img src="logo.png" alt="Ghetto Coder" class="nav-logo-img"/></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="certificates.html">Certificates</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fa-solid fa-sun" id="themeIcon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="page contact-page">
+    <div class="page-header reveal">
+      <h1 class="section-title">Get In <span class="accent">Touch</span></h1>
+      <p class="page-subtitle">Have a project in mind or want to collaborate? Drop me a message.</p>
+    </div>
+
+    <section class="contact-layout reveal">
+
+      <!-- LEFT: social / info -->
+      
+        </div>
+        <div class="info-item">
+          <i class="fa-solid fa-location-dot info-icon"></i>
+          <div>
+            <p class="info-label">Location</p>
+            <p class="info-value">Zimbabwe 🇿🇼</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fa-solid fa-clock info-icon"></i>
+          <div>
+            <p class="info-label">Availability</p>
+            <p class="info-value">Open to opportunities</p>
+          </div>
+        </div>
+
+        <!-- ──────────────────────────────────────────
+             SOCIAL MEDIA ICONS
+             HOW TO CONNECT EACH ICON TO YOUR ACCOUNT:
+             1. Find your profile URL on each platform.
+             2. Replace the href="#" with your URL.
+                Examples:
+                LinkedIn  → href="https://linkedin.com/in/YOUR-USERNAME"
+                GitHub    → href="https://github.com/YOUR-USERNAME"
+                Twitter/X → href="https://twitter.com/YOUR-HANDLE"
+                WhatsApp  → href="https://wa.me/YOUR-PHONE-NUMBER"
+                           (include country code, e.g. 2637XXXXXXXX)
+             3. Save and reload — the icon is now clickable!
+        ─────────────────────────────────────────── -->
+        <div class="social-strip">
+          <a href="https://www.linkedin.com/in/michael-nyamande-05561a3b3" target="_blank" rel="noopener" class="social-icon linkedin" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="https://github.com/MichaelNyamandeGhettoCoder" target="_blank" rel="noopener" class="social-icon github" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+      
+          <a href="href="https://wa.link/zwrjxe" target="_blank" rel="noopener" class="social-icon whatsapp" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT: form -->
+      <div class="contact-form-wrap">
+        <div id="formSuccess" class="form-success" style="display:none;">
+          <i class="fa-solid fa-circle-check"></i>
+          <p>Message sent! I'll get back to you shortly.</p>
+        </div>
+
+        <!--
+          NOTE: This form uses Formspree (free) to actually send emails.
+          HOW TO ACTIVATE:
+          1. Go to https://formspree.io and create a free account.
+          2. Create a new form — you'll get a unique endpoint URL like:
+             https://formspree.io/f/XXXXXXXX
+          3. Replace action="#" below with that URL.
+          4. That's it — submissions will arrive in your email inbox!
+        -->
+        <form id="contactForm" action="https://formspree.io/f/mwvwgzzp" method="POST" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="off"/>
+            <span class="form-error" id="nameError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com"/>
+            <span class="form-error" id="emailError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…"></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span>Send Message</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Michael Nyamande · Built with <span class="accent">❤</span> &amp; code</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
